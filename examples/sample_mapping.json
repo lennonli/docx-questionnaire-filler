@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "Q1",
+      "question_index": 21,
+      "reply_exists": true,
+      "reply_indices": [22]
+    },
+    {
+      "id": "Q2",
+      "question_index": 23,
+      "reply_exists": false,
+      "reply_indices": []
+    },
+    {
+      "id": "Q3",
+      "question_index": 25,
+      "reply_exists": true,
+      "reply_indices": [26]
+    },
+    {
+      "id": "Q7",
+      "question_index": 34,
+      "reply_exists": true,
+      "reply_indices": [35, 36]
+    }
+  ],
+  "replies": {
+    "Q1": "回复：我是创始人之一，公司2017年成立...",
+    "Q2": "回复：本次为现场访谈...",
+    "Q3": "回复：主要由我本人按需与汉得进行接洽...",
+    "Q7": ["回复：2018/2019年开始合作...", "回复：合作期间没有中断..."]
+  }
+}
